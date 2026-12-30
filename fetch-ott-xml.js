@@ -88,5 +88,4 @@ async function getCommonsThumbAndLicense(fileName) {
     const page = Object.values(pages)[0];
     const info = page?.imageinfo?.[0];
     if (!info) return null;
-
-    const license = info.extmetadata?.LicenseShortName?.value || '
+const license = info.extmetadata?.LicenseShortName?.value || '
