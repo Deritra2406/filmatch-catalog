@@ -1,589 +1,381 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<catalog region="IN" updated="2026-12-30">
-
-  <movie id="1620334">
-    <title>Revenge</title>
-    <platform>Netflix</platform>
+<catalog updated="2026-12-30" source="Wikidata-CC0">
+  <movie id="Q768223">
+    <title>The Secret Heart</title>
     <year>2026</year>
-    <rating>5.4</rating>
-    <genres>
-      <genre>Comedy</genre>
-      <genre>Thriller</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.</description>
-    <image>https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1620334-zemsta/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="969681">
-    <title>Spider-Man: Brand New Day</title>
-    <platform>Netflix</platform>
-    <year>2026</year>
-    <rating>8.4</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Action</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.</description>
-    <image>https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1457866">
-    <title>THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH</title>
-    <platform>Netflix</platform>
-    <year>2026</year>
-    <rating>7.3</rating>
-    <genres>
-      <genre>Comedy</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.</description>
-    <image>https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="771">
-    <title>Home Alone</title>
-    <platform>JioHotstar</platform>
-    <year>1990</year>
-    <rating>7.5</rating>
-    <genres>
-      <genre>Comedy</genre>
-      <genre>Family</genre>
-    </genres>
-    <description>Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.</description>
-    <image>https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/771-home-alone/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="693134">
-    <title>Dune: Part Two</title>
-    <platform>Netflix</platform>
-    <year>2024</year>
-    <rating>8.1</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.</description>
-    <image>https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="671">
-    <title>Harry Potter and the Philosopher's Stone</title>
-    <platform>JioHotstar</platform>
-    <year>2001</year>
-    <rating>7.9</rating>
-    <genres>
-      <genre>Adventure</genre>
-      <genre>Fantasy</genre>
-    </genres>
-    <description>Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.</description>
-    <image>https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/671-harry-potter-and-the-philosopher-s-stone/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="940009">
-    <title>Ray Gunn</title>
-    <platform>Netflix</platform>
-    <year>2026</year>
-    <rating>7.9</rating>
-    <genres>
-      <genre>Animation</genre>
-      <genre>Science Fiction</genre>
-      <genre>Crime</genre>
-      <genre>Mystery</genre>
-    </genres>
-    <description>In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.</description>
-    <image>https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1623160">
-    <title>Proxies</title>
-    <platform>Netflix</platform>
-    <year>2026</year>
-    <rating>7.8</rating>
-    <genres>
-      <genre>Mystery</genre>
-      <genre>Thriller</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.</description>
-    <image>https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="438631">
-    <title>Dune</title>
-    <platform>Netflix</platform>
-    <year>2021</year>
-    <rating>7.8</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.</description>
-    <image>https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/438631-dune/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="755898">
-    <title>War of the Worlds</title>
-    <platform>Amazon Prime Video</platform>
-    <year>2025</year>
-    <rating>4.0</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Thriller</genre>
-    </genres>
-    <description>Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.</description>
-    <image>https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/755898-war-of-the-worlds/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1322273">
-    <title>Aakasamlo Oka Tara</title>
-    <platform>Netflix</platform>
-    <year>2026</year>
-    <rating>8.1</rating>
-    <genres>
-      <genre>Drama</genre>
-      <genre>Romance</genre>
-    </genres>
-    <description>A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.</description>
-    <image>https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="687163">
-    <title>Project Hail Mary</title>
-    <platform>Amazon Prime Video</platform>
-    <year>2026</year>
-    <rating>8.6</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Adventure</genre>
-      <genre>Comedy</genre>
-    </genres>
-    <description>Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.</description>
-    <image>https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="299536">
-    <title>Avengers: Infinity War</title>
-    <platform>JioHotstar</platform>
-    <year>2018</year>
-    <rating>8.2</rating>
-    <genres>
-      <genre>Adventure</genre>
-      <genre>Action</genre>
-      <genre>Science Fiction</genre>
-    </genres>
-    <description>As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.</description>
-    <image>https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="157336">
-    <title>Interstellar</title>
-    <platform>Netflix</platform>
-    <year>2014</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Adventure</genre>
-      <genre>Drama</genre>
-      <genre>Science Fiction</genre>
-    </genres>
-    <description>The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.</description>
-    <image>https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/157336-interstellar/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="27205">
-    <title>Inception</title>
-    <platform>Netflix</platform>
-    <year>2010</year>
-    <rating>8.4</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Science Fiction</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: &quot;inception&quot;, the implantation of another person's idea into a target's subconscious.</description>
-    <image>https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/27205-inception/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1339713">
-    <title>Obsession</title>
-    <platform>JioHotstar</platform>
-    <year>2026</year>
-    <rating>8.1</rating>
-    <genres>
-      <genre>Horror</genre>
-      <genre>Thriller</genre>
-    </genres>
-    <description>After breaking the mysterious &quot;One Wish Willow&quot; to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.</description>
-    <image>https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1339713-obsession/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="872585">
-    <title>Oppenheimer</title>
-    <platform>JioHotstar</platform>
-    <year>2023</year>
+    <genre>drama film</genre>
+    <runtime>88 min</runtime>
     <rating>8.0</rating>
-    <genres>
-      <genre>Drama</genre>
-      <genre>History</genre>
-      <genre>War</genre>
-    </genres>
-    <description>The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.</description>
-    <image>https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/872585-oppenheimer/watch?locale=IN</deeplink>
+    <poster>https://upload.wikimedia.org/wikipedia/commons/c/cc/June_Allyson_in_The_Secret_Heart_trailer.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</poster>
+    <credit>Public domain - Trailer screenshot</credit>
+    <overview>1946 film by Robert Zigler Leonard</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=The%20Secret%20Heart" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=The%20Secret%20Heart" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=The%20Secret%20Heart" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=The%20Secret%20Heart" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=The%20Secret%20Heart" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=The%20Secret%20Heart" />
+    </availability>
   </movie>
-
-  <movie id="772">
-    <title>Home Alone 2: Lost in New York</title>
-    <platform>JioHotstar</platform>
-    <year>1992</year>
-    <rating>6.8</rating>
-    <genres>
-      <genre>Comedy</genre>
-      <genre>Family</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.</description>
-    <image>https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/772-home-alone-2-lost-in-new-york/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="24428">
-    <title>The Avengers</title>
-    <platform>JioHotstar</platform>
-    <year>2012</year>
-    <rating>8.1</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Action</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!</description>
-    <image>https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/24428-the-avengers/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="155">
-    <title>The Dark Knight</title>
-    <platform>Netflix</platform>
-    <year>2008</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Thriller</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.</description>
-    <image>https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/155-the-dark-knight/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="299534">
-    <title>Avengers: Endgame</title>
-    <platform>JioHotstar</platform>
-    <year>2019</year>
-    <rating>8.2</rating>
-    <genres>
-      <genre>Adventure</genre>
-      <genre>Science Fiction</genre>
-      <genre>Action</genre>
-    </genres>
-    <description>After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.</description>
-    <image>https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="550">
-    <title>Fight Club</title>
-    <platform>Netflix</platform>
-    <year>1999</year>
-    <rating>8.4</rating>
-    <genres>
-      <genre>Drama</genre>
-      <genre>Thriller</genre>
-    </genres>
-    <description>A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground &quot;fight clubs&quot; forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.</description>
-    <image>https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/550-fight-club/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="634649">
-    <title>Spider-Man: No Way Home</title>
-    <platform>JioHotstar</platform>
-    <year>2021</year>
-    <rating>7.9</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Adventure</genre>
-      <genre>Science Fiction</genre>
-    </genres>
-    <description>Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.</description>
-    <image>https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="238">
-    <title>The Godfather</title>
-    <platform>Netflix</platform>
-    <year>1972</year>
-    <rating>8.7</rating>
-    <genres>
-      <genre>Drama</genre>
-      <genre>Crime</genre>
-    </genres>
-    <description>Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.</description>
-    <image>https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/238-the-godfather/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1579433">
-    <title>Mission: Cross 2</title>
-    <platform>Netflix</platform>
+  <movie id="Q104898525">
+    <title>Waves</title>
     <year>2026</year>
-    <rating>7.4</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Comedy</genre>
-    </genres>
-    <description>Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.</description>
-    <image>https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=IN</deeplink>
+    <genre>drama film</genre>
+    <runtime>131 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/58th_Karlovy_Vary_International_Film_Festival%2C_Waves_42.jpg/500px-58th_Karlovy_Vary_International_Film_Festival%2C_Waves_42.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Alexandra Grulichová</credit>
+    <overview>2024 film directed by Jiří Mádl</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Waves" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Waves" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Waves" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Waves" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Waves" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Waves" />
+    </availability>
   </movie>
-
-  <movie id="120">
-    <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <platform>Netflix</platform>
-    <year>2001</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Adventure</genre>
-      <genre>Fantasy</genre>
-      <genre>Action</genre>
-    </genres>
-    <description>Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.</description>
-    <image>https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="603">
-    <title>The Matrix</title>
-    <platform>Amazon Prime Video</platform>
-    <year>1999</year>
-    <rating>8.3</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Science Fiction</genre>
-    </genres>
-    <description>The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.</description>
-    <image>https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/603-the-matrix/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1726">
-    <title>Iron Man</title>
-    <platform>JioHotstar</platform>
-    <year>2008</year>
-    <rating>7.7</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Science Fiction</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.</description>
-    <image>https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1726-iron-man/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1137888">
-    <title>The Man with the Bag</title>
-    <platform>Amazon Prime Video</platform>
+  <movie id="Q113244935">
+    <title>Spider-Man: Brand New Day</title>
     <year>2026</year>
-    <rating>6.4</rating>
-    <genres>
-      <genre>Family</genre>
-      <genre>Comedy</genre>
-      <genre>Action</genre>
-      <genre>Fantasy</genre>
-    </genres>
-    <description>When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.</description>
-    <image>https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=IN</deeplink>
+    <genre>fantasy film</genre>
+    <runtime>145 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tom_Holland_spider-man.jpg/500px-Tom_Holland_spider-man.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Drpepper222</credit>
+    <overview>2026 film directed by Destin Daniel Cretton</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Spider-Man%3A%20Brand%20New%20Day" />
+    </availability>
   </movie>
-
-  <movie id="1084244">
-    <title>Toy Story 5</title>
-    <platform>JioHotstar</platform>
+  <movie id="Q117429496">
+    <title>Hope</title>
     <year>2026</year>
-    <rating>8.2</rating>
-    <genres>
-      <genre>Animation</genre>
-      <genre>Family</genre>
-      <genre>Comedy</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.</description>
-    <image>https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1084244-toy-story-5/watch?locale=IN</deeplink>
+    <genre>horror film</genre>
+    <runtime>157 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%27Hope%27_screening.jpg/500px-%27Hope%27_screening.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Republic of Korea</credit>
+    <overview>2026 film directed by Na Hong-jin</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Hope" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Hope" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Hope" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Hope" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Hope" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Hope" />
+    </availability>
   </movie>
-
-  <movie id="617126">
-    <title>The Fantastic 4: First Steps</title>
-    <platform>JioHotstar</platform>
-    <year>2025</year>
-    <rating>6.9</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Adventure</genre>
-      <genre>Action</genre>
-    </genres>
-    <description>Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.</description>
-    <image>https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=IN</deeplink>
-  </movie>
-
-  <movie id="1275779">
-    <title>Disclosure Day</title>
-    <platform>JioHotstar</platform>
+  <movie id="Q123050446">
+    <title>I Am Frankelda</title>
     <year>2026</year>
-    <rating>7.4</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Thriller</genre>
-    </genres>
-    <description>A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.</description>
-    <image>https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1275779-disclosure-day/watch?locale=IN</deeplink>
+    <genre>fantasy film</genre>
+    <runtime>113 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/La_Animole_soy_frankelda_%281%29.jpg/500px-La_Animole_soy_frankelda_%281%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY 4.0 - Ferfive</credit>
+    <overview>2025 Mexican animated stop-motion film</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=I%20Am%20Frankelda" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=I%20Am%20Frankelda" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=I%20Am%20Frankelda" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=I%20Am%20Frankelda" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=I%20Am%20Frankelda" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=I%20Am%20Frankelda" />
+    </availability>
   </movie>
-
-  <movie id="936075">
-    <title>Michael</title>
-    <platform>JioHotstar</platform>
+  <movie id="Q124364048">
+    <title>Father Mother Sister Brother</title>
     <year>2026</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Music</genre>
-      <genre>Drama</genre>
-    </genres>
-    <description>The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.</description>
-    <image>https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/936075-michael/watch?locale=IN</deeplink>
+    <genre>anthology film</genre>
+    <runtime>110 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Father_Mother_Sister_Brother-69514.jpg/500px-Father_Mother_Sister_Brother-69514.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Harald Krichel</credit>
+    <overview>2025 film directed by Jim Jarmusch</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Father%20Mother%20Sister%20Brother" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Father%20Mother%20Sister%20Brother" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Father%20Mother%20Sister%20Brother" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Father%20Mother%20Sister%20Brother" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Father%20Mother%20Sister%20Brother" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Father%20Mother%20Sister%20Brother" />
+    </availability>
   </movie>
-
-  <movie id="1559982">
-    <title>Give Me Some Sugah</title>
-    <platform>Netflix</platform>
+  <movie id="Q128787358">
+    <title>Romería</title>
     <year>2026</year>
-    <rating>7.7</rating>
-    <genres>
-      <genre>Drama</genre>
-    </genres>
-    <description>A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.</description>
-    <image>https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/1559982-give-me-some-sugah/watch?locale=IN</deeplink>
+    <genre>drama film</genre>
+    <runtime>114 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Main_Cast_of_Romer%C3%ADa_at_2025_Cannes_Red_Carpet_for_Romer%C3%ADa_2.jpg/500px-Main_Cast_of_Romer%C3%ADa_at_2025_Cannes_Red_Carpet_for_Romer%C3%ADa_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Kacy Bao</credit>
+    <overview>Catalan 2025 film by Carla Simón</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Romer%C3%ADa" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Romer%C3%ADa" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Romer%C3%ADa" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Romer%C3%ADa" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Romer%C3%ADa" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Romer%C3%ADa" />
+    </availability>
   </movie>
-
-  <movie id="562">
-    <title>Die Hard</title>
-    <platform>JioHotstar</platform>
-    <year>1988</year>
-    <rating>7.8</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Thriller</genre>
-    </genres>
-    <description>High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.</description>
-    <image>https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/562-die-hard/watch?locale=IN</deeplink>
+  <movie id="Q129423731">
+    <title>28 Years Later: The Bone Temple</title>
+    <year>2026</year>
+    <genre>horror film</genre>
+    <runtime>109 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Alfie_Williams_at_the_London_premiere_of_28_Years_Later_The_Bone_Temple.jpg/500px-Alfie_Williams_at_the_London_premiere_of_28_Years_Later_The_Bone_Temple.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Alfie Dobson</credit>
+    <overview>2026 film directed by Nia DaCosta</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=28%20Years%20Later%3A%20The%20Bone%20Temple" />
+    </availability>
   </movie>
-
-  <movie id="496243">
-    <title>Parasite</title>
-    <platform>Sonyliv Amazon Channel</platform>
-    <year>2019</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Comedy</genre>
-      <genre>Thriller</genre>
-      <genre>Drama</genre>
-    </genres>
-    <description>All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.</description>
-    <image>https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/496243-gisaengchung/watch?locale=IN</deeplink>
+  <movie id="Q130240838">
+    <title>Mike &amp; Nick &amp; Nick &amp; Alice</title>
+    <year>2026</year>
+    <genre>buddy film</genre>
+    <runtime>107 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://upload.wikimedia.org/wikipedia/commons/3/3e/Mike_%26_Nick_%26_Nick_%26_Alice.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</poster>
+    <credit>CC0 - Machete kills</credit>
+    <overview>2026 film directed by BenDavid Grabinski</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Mike%20%26%20Nick%20%26%20Nick%20%26%20Alice" />
+    </availability>
   </movie>
-
-  <movie id="8871">
-    <title>How the Grinch Stole Christmas</title>
-    <platform>Netflix</platform>
-    <year>2000</year>
-    <rating>6.8</rating>
-    <genres>
-      <genre>Family</genre>
-      <genre>Comedy</genre>
-      <genre>Fantasy</genre>
-    </genres>
-    <description>The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...</description>
-    <image>https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/8871-how-the-grinch-stole-christmas/watch?locale=IN</deeplink>
+  <movie id="Q130751977">
+    <title>Victorian Psycho</title>
+    <year>2026</year>
+    <genre>thriller film</genre>
+    <runtime>102 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Victorian_Psycho_premiere_opening_at_2026_Cannes_Film_Festival_02.jpg/500px-Victorian_Psycho_premiere_opening_at_2026_Cannes_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Keith Nixon Jr</credit>
+    <overview>2026 film directed by Zachary Wigon</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Victorian%20Psycho" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Victorian%20Psycho" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Victorian%20Psycho" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Victorian%20Psycho" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Victorian%20Psycho" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Victorian%20Psycho" />
+    </availability>
   </movie>
-
-  <movie id="566525">
-    <title>Shang-Chi and the Legend of the Ten Rings</title>
-    <platform>JioHotstar</platform>
-    <year>2021</year>
-    <rating>7.5</rating>
-    <genres>
-      <genre>Action</genre>
-      <genre>Adventure</genre>
-      <genre>Fantasy</genre>
-    </genres>
-    <description>Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.</description>
-    <image>https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=IN</deeplink>
+  <movie id="Q131462624">
+    <title>Deaf</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>100 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Premios_Goya_2026_-_Equipo_Sorda.jpg/500px-Premios_Goya_2026_-_Equipo_Sorda.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Pedro J Pacheco</credit>
+    <overview>2025 Spanish drama film</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Deaf" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Deaf" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Deaf" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Deaf" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Deaf" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Deaf" />
+    </availability>
   </movie>
-
-  <movie id="129">
-    <title>Spirited Away</title>
-    <platform>Netflix</platform>
-    <year>2001</year>
-    <rating>8.5</rating>
-    <genres>
-      <genre>Animation</genre>
-      <genre>Family</genre>
-      <genre>Fantasy</genre>
-      <genre>Adventure</genre>
-    </genres>
-    <description>A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.</description>
-    <image>https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=IN</deeplink>
+  <movie id="Q131372717">
+    <title>Nightborn</title>
+    <year>2026</year>
+    <genre>horror film</genre>
+    <runtime>92 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nightborn_Movie_cast_at_Berlin_Film_Festival_2026%2C_%28P1230641%29.jpg/500px-Nightborn_Movie_cast_at_Berlin_Film_Festival_2026%2C_%28P1230641%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - User:Celestinesucess</credit>
+    <overview>2026 film directed by Hanna Bergholm</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Nightborn" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Nightborn" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Nightborn" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Nightborn" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Nightborn" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Nightborn" />
+    </availability>
   </movie>
-
-  <movie id="335984">
-    <title>Blade Runner 2049</title>
-    <platform>Amazon Prime Video</platform>
-    <year>2017</year>
-    <rating>7.6</rating>
-    <genres>
-      <genre>Science Fiction</genre>
-      <genre>Drama</genre>
-    </genres>
-    <description>Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.</description>
-    <image>https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg</image>
-    <deeplink>https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=IN</deeplink>
+  <movie id="Q132322745">
+    <title>Urchin</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>99 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Urchin_%282025%29.png/500px-Urchin_%282025%29.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC0 - Joost Pauwels</credit>
+    <overview>2025 British film directed by Harris Dickinson</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Urchin" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Urchin" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Urchin" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Urchin" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Urchin" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Urchin" />
+    </availability>
+  </movie>
+  <movie id="Q132456674">
+    <title>A Private Life</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>100 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_Private_Life-60135.jpg/500px-A_Private_Life-60135.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Harald Krichel</credit>
+    <overview>2025 film directed by Rebecca Zlotowski</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=A%20Private%20Life" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=A%20Private%20Life" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=A%20Private%20Life" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=A%20Private%20Life" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=A%20Private%20Life" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=A%20Private%20Life" />
+    </availability>
+  </movie>
+  <movie id="Q132192625">
+    <title>Alpha</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>128 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Alpha_avant-premi%C3%A8re.jpg/500px-Alpha_avant-premi%C3%A8re.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC0 - ManoSolo13241324</credit>
+    <overview>film by Julia Ducournau</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Alpha" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Alpha" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Alpha" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Alpha" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Alpha" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Alpha" />
+    </availability>
+  </movie>
+  <movie id="Q132732126">
+    <title>Sundays</title>
+    <year>2026</year>
+    <genre>teen drama film</genre>
+    <runtime>115 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Premios_Goya_2026_-_Los_domingos.jpg/500px-Premios_Goya_2026_-_Los_domingos.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Pedro J Pacheco</credit>
+    <overview>Spanish film</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Sundays" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Sundays" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Sundays" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Sundays" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Sundays" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Sundays" />
+    </availability>
+  </movie>
+  <movie id="Q133852992">
+    <title>Heads or Tails?</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>120 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Alex_C._Lo%2C_Matteo_Zoppis%2C_Nadia_Tereszkiewicz_and_Alessio_Rigo_de_Righi_and_team_at_the_2025_Locarno_Film_Festival_2.jpg/500px-Alex_C._Lo%2C_Matteo_Zoppis%2C_Nadia_Tereszkiewicz_and_Alessio_Rigo_de_Righi_and_team_at_the_2025_Locarno_Film_Festival_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Segolene Liger</credit>
+    <overview>2025 film by Alessio Rigo de Righi and Matteo Zoppis</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Heads%20or%20Tails%3F" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Heads%20or%20Tails%3F" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Heads%20or%20Tails%3F" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Heads%20or%20Tails%3F" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Heads%20or%20Tails%3F" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Heads%20or%20Tails%3F" />
+    </availability>
+  </movie>
+  <movie id="Q134480207">
+    <title>Exit 8</title>
+    <year>2026</year>
+    <genre>psychological horror fiction</genre>
+    <runtime>95 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Main_Cast_of_Exit_8_at_2025_Cannes_Red_Carpet.jpg/500px-Main_Cast_of_Exit_8_at_2025_Cannes_Red_Carpet.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Kacy Bao</credit>
+    <overview>2025 Japanese film by Genki Kawamura</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Exit%208" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Exit%208" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Exit%208" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Exit%208" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Exit%208" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Exit%208" />
+    </availability>
+  </movie>
+  <movie id="Q134278077">
+    <title>A Poet</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>120 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_cast_of_Un_Poeta_2025_Cannes_Photocall.jpg/500px-Main_cast_of_Un_Poeta_2025_Cannes_Photocall.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Kacy Bao</credit>
+    <overview>2025 film directed by Simón Mesa Soto</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=A%20Poet" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=A%20Poet" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=A%20Poet" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=A%20Poet" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=A%20Poet" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=A%20Poet" />
+    </availability>
+  </movie>
+  <movie id="Q134285034">
+    <title>Colony</title>
+    <year>2026</year>
+    <genre>horror film</genre>
+    <runtime>123 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/20260406_Colony_cast.png/500px-20260406_Colony_cast.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY 3.0 - 티비텐 TV10</credit>
+    <overview>2026 film directed by Yeon Sang-ho</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=Colony" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=Colony" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=Colony" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=Colony" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=Colony" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=Colony" />
+    </availability>
+  </movie>
+  <movie id="Q134548431">
+    <title>La bola negra</title>
+    <year>2026</year>
+    <genre>drama film</genre>
+    <runtime>159 min</runtime>
+    <rating>8.0</rating>
+    <poster>https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Javier_Ambrossi_and_Javier_Calvo_at_the_2026_Cannes_Film_Festival_holding_award_04.jpg/500px-Javier_Ambrossi_and_Javier_Calvo_at_the_2026_Cannes_Film_Festival_holding_award_04.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</poster>
+    <credit>CC BY-SA 4.0 - Kevin Payravi</credit>
+    <overview>2026 film directed by Javier Calvo and Javier Ambrossi</overview>
+    <availability>
+      <region code="IN" platform="JioHotstar / Netflix" deeplink="https://www.justwatch.com/in/search?q=La%20bola%20negra" />
+      <region code="US" platform="Max / Netflix" deeplink="https://www.justwatch.com/us/search?q=La%20bola%20negra" />
+      <region code="GB" platform="Netflix / Sky Go" deeplink="https://www.justwatch.com/uk/search?q=La%20bola%20negra" />
+      <region code="CA" platform="Crave / Netflix" deeplink="https://www.justwatch.com/ca/search?q=La%20bola%20negra" />
+      <region code="AE" platform="OSN+ / Netflix" deeplink="https://www.justwatch.com/ae/search?q=La%20bola%20negra" />
+      <region code="AU" platform="Stan / Netflix" deeplink="https://www.justwatch.com/au/search?q=La%20bola%20negra" />
+    </availability>
   </movie>
 </catalog>
