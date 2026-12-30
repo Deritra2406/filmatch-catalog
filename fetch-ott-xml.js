@@ -2,10 +2,22 @@ import fs from 'fs';
 
 const TARGET_COUNT = 10000;
 const START_YEAR = 2026;
-const END_YEAR = 1970; // Goes backwards until 10,000 movies are collected
+const END_YEAR = 1970;
 const PER_YEAR_LIMIT = 400;
 
 const USER_AGENT = 'FilmatchCatalogBot/1.0 (https://github.com/Deritra2406/filmatch-catalog)';
+
+const BAD_IMAGE_WORDS = [
+  'premiere', 'festival', 'cannes', 'sundance', 'venice', 'tiff',
+  'ovation', 'cast', 'crew', 'press', 'conference', 'screening',
+  'red carpet', 'carpet', 'panel', 'q&a', 'award', 'ceremony',
+  'actor', 'actress', 'director', 'producer', 'talk', 'interview'
+];
+
+function isLikelyEventPhoto(fileUrl = '') {
+  const decoded = decodeURIComponent(fileUrl).toLowerCase();
+  return BAD_IMAGE_WORDS.some((word) => decoded.includes(word));
+}
 
 function escapeXml(str = '') {
   return String(str)
@@ -64,10 +76,14 @@ async function main() {
       const qid = row.film?.value?.split('/').pop();
       const title = row.filmLabel?.value;
       if (!qid || !title || title.startsWith('Q') || seen.has(qid)) continue;
-      seen.add(qid);
 
       const rawPoster = (row.poster?.value || '').replace('http://', 'https://');
-      const poster = rawPoster ? `${rawPoster}?width=500` : '';
+      if (!rawPoster || isLikelyEventPhoto(rawPoster)) {
+        continue; // Skip event/crew photos instead of using them as a poster
+      }
+
+      seen.add(qid);
+      const poster = `${rawPoster}?width=500`;
       const runtime = row.runtime?.value ? `${Math.round(Number(row.runtime.value))} min` : '120 min';
 
       movies.push({
@@ -81,7 +97,6 @@ async function main() {
       });
     }
 
-    // Small pause to be polite to Wikidata's shared rate limits
     await sleep(600);
   }
 
