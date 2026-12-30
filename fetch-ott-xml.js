@@ -1,87 +1,92 @@
 import fs from 'fs';
 
-const TMDB_TOKEN = process.env.TMDB_TOKEN;
-if (!TMDB_TOKEN) {
-  console.error('Missing TMDB_TOKEN secret!');
-  process.exit(1);
-}
-
-const REGION = 'IN';
-const IMG_BASE = 'https://image.tmdb.org/t/p/w500';
-const headers = {
-  accept: 'application/json',
-  Authorization: `Bearer ${TMDB_TOKEN}`
-};
-
-const ALLOWED_OTTS = [
-  'Netflix',
-  'Amazon Prime Video',
-  'Disney Plus Hotstar',
-  'JioHotstar',
-  'ZEE5',
-  'Sony Liv',
-  'Apple TV+'
+const REGIONS = [
+  {
+    code: 'IN',
+    platform: 'JioHotstar / Netflix',
+    buildUrl: (title) => `https://www.justwatch.com/in/search?q=${encodeURIComponent(title)}`
+  },
+  {
+    code: 'US',
+    platform: 'Max / Netflix',
+    buildUrl: (title) => `https://www.justwatch.com/us/search?q=${encodeURIComponent(title)}`
+  },
+  {
+    code: 'GB',
+    platform: 'Netflix / Sky Go',
+    buildUrl: (title) => `https://www.justwatch.com/uk/search?q=${encodeURIComponent(title)}`
+  },
+  {
+    code: 'CA',
+    platform: 'Crave / Netflix',
+    buildUrl: (title) => `https://www.justwatch.com/ca/search?q=${encodeURIComponent(title)}`
+  },
+  {
+    code: 'AE',
+    platform: 'OSN+ / Netflix',
+    buildUrl: (title) => `https://www.justwatch.com/ae/search?q=${encodeURIComponent(title)}`
+  },
+  {
+    code: 'AU',
+    platform: 'Stan / Netflix',
+    buildUrl: (title) => `https://www.justwatch.com/au/search?q=${encodeURIComponent(title)}`
+  }
 ];
+
+const USER_AGENT = 'FilmatchCatalogBot/1.0 (https://github.com/Deritra2406/filmatch-catalog)';
 
 function escapeXml(str = '') {
   return String(str)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
 }
 
-async function main() {
-  const genreRes = await fetch('https://api.themoviedb.org/3/genre/movie/list?language=en-US', { headers });
-  const { genres = [] } = await genreRes.json();
-  const genreMap = Object.fromEntries(genres.map(g => [g.id, g.name]));
-
-  const movies = [];
-  for (let page = 1; page <= 2; page++) {
-    const url = `https://api.themoviedb.org/3/discover/movie?watch_region=${REGION}&with_watch_monetization_types=flatrate&sort_by=popularity.desc&page=${page}`;
-    const res = await fetch(url, { headers });
-    const data = await res.json();
-
-    for (const m of data.results || []) {
-      const provRes = await fetch(`https://api.themoviedb.org/3/movie/${m.id}/watch/providers`, { headers });
-      const provData = await provRes.json();
-      const inFlatrate = provData.results?.[REGION]?.flatrate || [];
-
-      const matchedOtt = inFlatrate.find(p =>
-        ALLOWED_OTTS.some(name => p.provider_name.toLowerCase().includes(name.toLowerCase().split(' ')[0]))
-      );
-      if (!matchedOtt) continue;
-
-      movies.push({
-        id: m.id,
-        title: m.title,
-        platform: matchedOtt.provider_name,
-        year: m.release_date ? m.release_date.slice(0, 4) : '',
-        rating: m.vote_average ? m.vote_average.toFixed(1) : 'N/A',
-        description: m.overview || 'No description available.',
-        image: m.poster_path ? `${IMG_BASE}${m.poster_path}` : '',
-        genres: (m.genre_ids || []).map(id => genreMap[id]).filter(Boolean),
-        deeplink: provData.results?.[REGION]?.link || ''
-      });
+function loadOverrides() {
+  try {
+    if (fs.existsSync('overrides.json')) {
+      return JSON.parse(fs.readFileSync('overrides.json', 'utf-8'));
     }
+  } catch (err) {
+    console.warn('Could not parse overrides.json, continuing without overrides:', err.message);
   }
-
-  const xmlItems = movies.map(m => `
-  <movie id="${m.id}">
-    <title>${escapeXml(m.title)}</title>
-    <platform>${escapeXml(m.platform)}</platform>
-    <year>${escapeXml(m.year)}</year>
-    <rating>${escapeXml(m.rating)}</rating>
-    <genres>${m.genres.map(g => `\n      <genre>${escapeXml(g)}</genre>`).join('')}
-    </genres>
-    <description>${escapeXml(m.description)}</description>
-    <image>${escapeXml(m.image)}</image>
-    <deeplink>${escapeXml(m.deeplink)}</deeplink>
-  </movie>`).join('\n');
-
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<catalog region="${REGION}" updated="${new Date().toISOString().slice(0, 10)}">\n${xmlItems}\n</catalog>`;
-  fs.writeFileSync('movies.xml', xml, 'utf-8');
-  console.log(`Saved ${movies.length} movies to movies.xml`);
+  return {};
 }
 
-main();
+function extractCommonsFilename(specialFilePathUrl = '') {
+  try {
+    const clean = specialFilePathUrl.split('?')[0];
+    const parts = clean.split('/Special:FilePath/');
+    if (parts.length < 2) return null;
+    return decodeURIComponent(parts[1]);
+  } catch {
+    return null;
+  }
+}
+
+async function getCommonsThumbAndLicense(fileName) {
+  if (!fileName) return null;
+  const params = new URLSearchParams({
+    action: 'query',
+    format: 'json',
+    origin: '*',
+    titles: fileName.startsWith('File:') ? fileName : `File:${fileName}`,
+    prop: 'imageinfo',
+    iiprop: 'url|extmetadata',
+    iiurlwidth: '500'
+  });
+
+  try {
+    const res = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, {
+      headers: { 'User-Agent': USER_AGENT }
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const pages = data?.query?.pages || {};
+    const page = Object.values(pages)[0];
+    const info = page?.imageinfo?.[0];
+    if (!info) return null;
+
+    const license = info.extmetadata?.LicenseShortName?.value || '
